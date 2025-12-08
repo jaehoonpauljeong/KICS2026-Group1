@@ -3,8 +3,8 @@ This is the project for Group1 in Data Modeling Class.
 
 
 # SDN QoS Control System  
-Ubuntu 20.04 LTS
-Python 3.8
+Ubuntu 20.04 LTS,
+Python 3.8,
 Ryu Controller (v4.34) + Mininet (2.3.0) + YANG Model + Flask Decision Engine  
 
 This document provides full installation steps and a complete test manual for running an SDN-based QoS control system.  

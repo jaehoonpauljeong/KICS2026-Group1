@@ -4,7 +4,7 @@ This is the project for Group1 in Data Modeling Class.
 
 # SDN QoS Control System  
 Ryu Controller (v4.34) + Mininet (2.3.0) + YANG Model + Flask Decision Engine  
-Ubuntu 24.04.3 LTS
+Ubuntu 20.04 LTS
 
 This document provides full installation steps and a complete test manual for running an SDN-based QoS control system.  
 The system prioritizes video traffic by throttling file download traffic based on real-time monitoring, YANG-modeled policies, and Ryu OpenFlow control.

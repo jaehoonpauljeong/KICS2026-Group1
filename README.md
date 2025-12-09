@@ -133,6 +133,6 @@ python3 current_network.py
 
 ---
 
-## 3.10 In the “Node: vSrv” xterm, select menu option 1 and enter 30 seconds.
+## 3.10 In the “Node: dSrv” xterm, select menu option 1 and enter 30 seconds.
 
 ---
